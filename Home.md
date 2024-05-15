@@ -1,7 +1,5 @@
-Welcome to the LEAP-HI wiki!
-
 ## Coastal Flooding-Related Saltwater Deterioration and Earthquake Risk and Mitigation
-###Assessing and mitigating compounding risks to building infrastructure and communities.
+### Assessing and mitigating compounding risks to building infrastructure and communities.
 
 # [Overview](https://github.com/cartograforce/LEAP-HI/wiki/Overview)
 # [Team](https://github.com/cartograforce/LEAP-HI/wiki/Team)
