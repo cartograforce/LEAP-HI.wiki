@@ -7,6 +7,7 @@
 ## [Testbeds](https://github.com/cartograforce/LEAP-HI/wiki/Testbeds)
 ## [Publications](https://github.com/cartograforce/LEAP-HI/wiki/Publications)
 ## [Outreach](https://github.com/cartograforce/LEAP-HI/wiki/Outreach)
+## [Contact](https://github.com/cartograforce/LEAP-HI/wiki/Contact)
 
 
 
