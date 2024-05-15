@@ -1,4 +1,4 @@
-## Coastal Flooding-Related Saltwater Deterioration and Earthquake Risk and Mitigation
+# Coastal Flooding-Related Saltwater Deterioration and Earthquake Risk and Mitigation
 Assessing and mitigating compounding risks to building infrastructure and communities.
 
 # [Overview](https://github.com/cartograforce/LEAP-HI/wiki/Overview)
