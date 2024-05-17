@@ -9,6 +9,8 @@ Welcome to the LEAP-HI wiki!
 
 ![Eric](https://buffalo.box.com/s/60incsywatgszxoi5kathluemrshwf5g/Eric.jpg)
 
+![Doug](https://www.acsu.buffalo.edu/~bert/temp/Doug.jpg)
+
 https://buffalo.box.com/s/60incsywatgszxoi5kathluemrshwf5g
 
 ![TIM Markdown formatting](https://github.com/cartograforce/TIM-Wiki-images/blob/eb32c537450a0f9340195571240e637b2782154e/Eric.jpg)
