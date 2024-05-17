@@ -8,12 +8,7 @@ Communities living in these areas need support evaluating the compounding risk o
 Welcome to the LEAP-HI wiki!
 
 [Doug](https://www.acsu.buffalo.edu/~bert/temp/Doug.jpg)
-[hi.](https://www.acsu.buffalo.edu/~bert/temp/Doug.jpg)
 
-![TIM Markdown formatting](https://github.com/cartograforce/TIM-Wiki-images/blob/eb32c537450a0f9340195571240e637b2782154e/Eric.jpg?raw=true)\
-_Markdown formatting in TIM Notes view_
-
-![TIM Markdown formatting](https://github.com/cartograforce/TIM-Wiki-images/blob/eb32c537450a0f9340195571240e637b2782154e/TIM-markdown-formatting.png?raw=true)\
  
 
-![ger](https://www.homepages.buffalo.edu/public_html/temp/Doug.jpg)
+![ger](https://homepages.buffalo.edu/public_html/temp/Doug.jpg)
