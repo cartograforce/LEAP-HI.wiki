@@ -7,11 +7,4 @@ Our research examines how the combined effects of flooding, saltwater deteriorat
 Communities living in these areas need support evaluating the compounding risk of saltwater deterioration and earthquakes, and identifying a range of effective mitigation options. Our findings will guide designers, building owners, insurers, city officials, and emergency responders in their hazard preparedness and response efforts. The findings will also inform building design, repair, retrofit, and maintenance policies and will raise public awareness of the long-term impacts of coastal flooding and mitigation options in earthquake prone areas.
 Welcome to the LEAP-HI wiki!
 
-![Eric](https://buffalo.box.com/s/60incsywatgszxoi5kathluemrshwf5g/Eric.jpg)
-
-![Doug](https://www.acsu.buffalo.edu/~bert/temp/Doug.jpg)
-
-https://buffalo.box.com/s/60incsywatgszxoi5kathluemrshwf5g
-
-![TIM Markdown formatting](https://github.com/cartograforce/TIM-Wiki-images/blob/eb32c537450a0f9340195571240e637b2782154e/Eric.jpg)
-_Markdown formatting in TIM Notes view_
+[Doug](https://www.acsu.buffalo.edu/~bert/temp/Doug.jpg)
