@@ -16,4 +16,4 @@ _Markdown formatting in TIM Notes view_
 ![TIM Markdown formatting](https://github.com/cartograforce/TIM-Wiki-images/blob/eb32c537450a0f9340195571240e637b2782154e/TIM-markdown-formatting.png?raw=true)\
  
 
-![ger](homepages.buffalo.edu/public_html/temp/Doug.jpg)
+![ger](https://www.homepages.buffalo.edu/public_html/temp/Doug.jpg)
