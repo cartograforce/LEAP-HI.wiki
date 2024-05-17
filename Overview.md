@@ -9,6 +9,8 @@ Welcome to the LEAP-HI wiki!
 
 [Doug](https://www.acsu.buffalo.edu/~bert/temp/Doug.jpg)
 
+![Eric](https://github.com/cartograforce/TIM-Wiki-images/blob/90d654ca7ad4e6501b7ccec0a592ca5154e29771/Eric.png?raw=true)
+
 [![Eric](https://github.com/cartograforce/TIM-Wiki-images/blob/90d654ca7ad4e6501b7ccec0a592ca5154e29771/Eric.png?raw=true)](https://github.com/cartograforce/TIM-Wiki-images/blob/90d654ca7ad4e6501b7ccec0a592ca5154e29771/Eric.png/Eric.png?raw=true)\
 _Conceptual diagram of the Timecode Indexing Module (TIM)._
 
