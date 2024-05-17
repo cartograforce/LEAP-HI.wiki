@@ -12,3 +12,6 @@ Welcome to the LEAP-HI wiki!
 
 ![TIM Markdown formatting](https://github.com/cartograforce/TIM-Wiki-images/blob/eb32c537450a0f9340195571240e637b2782154e/Eric.jpg?raw=true)\
 _Markdown formatting in TIM Notes view_
+
+![TIM Markdown formatting](https://github.com/cartograforce/TIM-Wiki-images/blob/eb32c537450a0f9340195571240e637b2782154e/TIM-markdown-formatting.png?raw=true)\
+_Markdown formatting in TIM Notes view_
