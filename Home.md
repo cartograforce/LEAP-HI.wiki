@@ -9,7 +9,7 @@
 ## [Outreach](https://github.com/cartograforce/LEAP-HI/wiki/Outreach)
 ## [Contact](https://github.com/cartograforce/LEAP-HI/wiki/Contact)
 
-[![Conceptual Diagram](https://github.com/cartograforce/TIM-Wiki-images/blob/90d654ca7ad4e6501b7ccec0a592ca5154e29771/TIM-Editor-Overview.png?raw=true)]
+![Conceptual Diagram](https://github.com/cartograforce/TIM-Wiki-images/blob/90d654ca7ad4e6501b7ccec0a592ca5154e29771/TIM-Editor-Overview.png?raw=true)
 
 
 
