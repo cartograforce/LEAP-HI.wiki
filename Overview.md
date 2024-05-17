@@ -8,4 +8,4 @@ Communities living in these areas need support evaluating the compounding risk o
 Welcome to the LEAP-HI wiki!
 
 [Doug](https://www.acsu.buffalo.edu/~bert/temp/Doug.jpg)
-![](https://www.acsu.buffalo.edu/~bert/temp/Doug.jpg)
+[](https://www.acsu.buffalo.edu/~bert/temp/Doug.jpg)
