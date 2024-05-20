@@ -11,7 +11,7 @@
 
 ![Conceptual Diagram](https://github.com/cartograforce/TIM-Wiki-images/blob/90d654ca7ad4e6501b7ccec0a592ca5154e29771/TIM-Editor-Overview.png?raw=true)
 
-![Conceptual Diagram](https://github.com/cartograforce/TIM-Wiki-images/blob/90d654ca7ad4e6501b7ccec0a592ca5154e29771/Eric.png?raw=true)
+![Conceptual Diagram](https://raw.githubusercontent.com/cartograforce/LEAP-HI/009ba1e31751768f8b8547e3f1e22f5c9c9e4c62/Doug.jpg)
 
 
 
