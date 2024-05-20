@@ -9,4 +9,4 @@
 ## [Outreach](https://github.com/cartograforce/LEAP-HI/wiki/Outreach)
 ## [Contact](https://github.com/cartograforce/LEAP-HI/wiki/Contact)
 
-![Hilo](https://raw.githubusercontent.com/cartograforce/LEAP-HI/009ba1e31751768f8b8547e3f1e22f5c9c9e4c62/P8080056rc.jpg)
+![Hilo](https://github.com/cartograforce/LEAP-HI/blob/main/P8080056rc.JPG?raw=true)
