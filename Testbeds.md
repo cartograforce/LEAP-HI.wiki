@@ -13,3 +13,5 @@ _Virtual Testbed: Based on a real US city urban downtown. 600 buildings represen
 
 ![Hilo, Hawaii](https://github.com/cartograforce/LEAP-HI/blob/main/P8070017c.JPG?raw=true)
 _Real-World Testbed: Hilo, Hawaii_
+
+![Hilo, Hawaii](https://github.com/cartograforce/LEAP-HI/blob/main/Hilo_Topo.png?raw=true)
