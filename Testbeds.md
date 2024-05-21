@@ -4,7 +4,7 @@ We will demonstrate our findings on two testbeds to engage community members and
 
 We will modify existing virtual communities, like the ones created by [NIST’s Center for Risk-Based Community Resilience Planning](http://resilience.colostate.edu/testbed.shtml), to represent a coastal community in a seismic area with clusters of low-, mid-, and high-rise buildings using a fine resolution for building spatial distribution. We will first assess the objective risk from compounding coastal flooding-related saltwater deterioration and seismicity virtually, then use those generalized results to inform modeling of the real testbed. 
 
-![Virtual City](https://github.com/cartograforce/LEAP-HI/blob/main/VirtualCity.JPG?raw=true)
+![Virtual City](https://github.com/cartograforce/LEAP-HI/blob/main/VirtualModel.JPG?raw=true)
 
 ## Hilo, Hawaii
 
