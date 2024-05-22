@@ -48,7 +48,7 @@
 <br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Max.jpg?raw=true" alt="drawing" width="20%"/>
 <br>
 
-[**Doug Lambert**](https://engineering.buffalo.edu/civil-structural-environmental/people/post-docs.html)
+[**Douglas Lambert**](https://engineering.buffalo.edu/civil-structural-environmental/people/post-docs.html)
 <br>Project Manager
 <br>University at Buffalo, SUNY
 <br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Doug.jpg?raw=true" alt="drawing" width="20%"/>
