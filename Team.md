@@ -1,5 +1,9 @@
 ## Interdisciplinary Research Team
 
+h2, TEST .markdown-rendered h2 {
+    margin-bottom: 0px;
+}
+
 ### [**Pinar Okumus**](https://engineering.buffalo.edu/civil-structural-environmental/people/faculty_directory/pinar-okumus.html)
 Associate Professor
 <br>University at Buffalo, SUNY
