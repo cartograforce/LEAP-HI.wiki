@@ -2,7 +2,7 @@
 
 <h3>Pinar Okumus</h3>
 <div>Test Div</div>
-<br>Associate Professor
+Associate Professor
 <br>University at Buffalo, SUNY
 <br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Pinar.jpg?raw=true" alt="drawing" width="20%"/>
 
