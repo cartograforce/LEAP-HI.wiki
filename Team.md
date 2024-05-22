@@ -1,9 +1,5 @@
 ## Interdisciplinary Research Team
 
-![UB](https://github.com/cartograforce/LEAP-HI/blob/main/UB.jpg?raw=true)
-<img src="https://github.com/cartograforce/LEAP-HI/blob/main/UHilo.png?raw=true" alt="drawing" width="20%"/>
-![WW](https://github.com/cartograforce/LEAP-HI/blob/main/WWashington.png?raw=true)
-
 <table border="0">
  <tr>
     <td><b style="font-size:30px">Title</b></td>
