@@ -13,7 +13,8 @@ Doug Lambert
     <td><b style="font-size:30px">Title 2</b></td>
  </tr>
  <tr>
-    <td>Lorem ipsum ...</td>
+    <td><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Doug.jpg?raw=true" alt="drawing" width="30%"/>
+</td>
     <td>Lorem ipsum ...</td>
  </tr>
 </table>
