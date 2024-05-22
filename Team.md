@@ -1,10 +1,5 @@
 ## Interdisciplinary Research Team
 
-<div><h3><a href="https://engineering.buffalo.edu/civil-structural-environmental/people/faculty_directory/pinar-okumus.html">Pinar Okumus</a></h3>
-<br>Associate Professor
-<br>University at Buffalo, SUNY
-<br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Pinar.jpg?raw=true" alt="drawing" width="20%"/></div>
-
 ### [Pinar Okumus](https://engineering.buffalo.edu/civil-structural-environmental/people/faculty_directory/pinar-okumus.html)
 <br>xAssociate Professor
 <br>xUniversity at Buffalo, SUNY
