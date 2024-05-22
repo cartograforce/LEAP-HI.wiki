@@ -1,6 +1,6 @@
 ## Interdisciplinary Research Team
 
-h2, TEST .markdown-rendered h2 {TEST 
+h2, .markdown-rendered h2 {TEST 
     margin-bottom: 0px;
 }
 
