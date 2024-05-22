@@ -20,17 +20,36 @@
 
 [**Oceana Francis**](http://www.cee.hawaii.edu/faculty-staff-main-2/2-faculty/francis/)
 <br>Professor
-<br>University at Buffalo, SUNY
+<br>University of Hawaii at Manoa
 <br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Oceana.jpg?raw=true" alt="drawing" width="20%"/>
 <br>Dr. Francis serves as a co-PI on the project. Her expertise includes coastal and riverine modeling, laboratory testing and instrumentation; assessing risk and vulnerability of infrastructure due to hydrodynamic hazards and climate change; and flood mitigation response. She leads tasks related to the simulation of coastal flooding on buildings and the implementation of inundation depths, using probability distribution functions, to create flood fragility functions.
 
 [**Rebekah Paci-Green**](https://cenv.wwu.edu/people/rebekah-paci-green)
 <br>Associate Professor
-<br>University at Buffalo, SUNY
+<br>Western Washington University
 <br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Rebekah.jpg?raw=true" alt="drawing" width="20%"/>
 <br>Dr. Paci-Green serves as a co-PI on the project. She brings expertise in natural hazards planning and community-based approaches to disaster risk reduction. She leads tasks focused on understanding the socio-economic factors impacting individuals and on jurisdictions taking mitigation action under compounding hazards of salt-water deterioration and earthquakes. 
 
-Linqiang,Linqiang Yang ,Research Associate,Univesity of Hawaii at Manoa,linqiang@hawaii.edu,https://www.cherlab.org/our-team
-Erik,Erik Benson,Research Assistant,"University at Buffalo, SUNY",erikbens@buffalo.edu,https://www.linkedin.com/in/erik-benson-2421721a1/
-Max,Maximilian Dixon,Consultant,Washington State Emergency Management Division,maximilian.dixon@mil.wa.gov,https://wacoastalnetwork.com/teams/dixon-maximilian/
-Doug,Doug Lambert,Project Manager,"University at Buffalo, SUNY",bert@buffalo.edu,https://engineering.buffalo.edu/civil-structural-environmental/people/post-docs.html
+[**Linqiang Yang**](https://www.cherlab.org/our-team)
+<br>Research Associate
+<br>University of Hawaii at Manoa
+<br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Linqiang.jpg?raw=true" alt="drawing" width="20%"/>
+<br>Dr. Linqiang Yang is a postdocotral research associate on the project. His expertise includes coastal hazard data processing and analysis, with a focus on sea level rise, coastal erosion, and storm surge. His tasks primarily involve simulating coastal flooding due to storm surges.
+
+[**Erik Benson**](https://www.linkedin.com/in/erik-benson-2421721a1/)
+<br>Research Assistant
+<br>University at Buffalo, SUNY
+<br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Linqiang.jpg?raw=true" alt="drawing" width="20%"/>
+<br>Erik Benson is a PhD student and research assistant. His focus is on modeling the corrosion of reinforced concrete due to coastal flooding, and the structural testing of corroded reinforced concrete.
+
+[**Doug Lambert**](https://engineering.buffalo.edu/civil-structural-environmental/people/post-docs.html)
+<br>Project Manager
+<br>University at Buffalo, SUNY
+<br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Linqiang.jpg?raw=true" alt="drawing" width="20%"/>
+<br>Dr. Lambert is co-manager of the project in collaboration with Dr. Okumus.  He brings extensive project management and multidisciplinary research experience from environmental engineering and oral history.
+
+[**Maximilian Dixon**](https://wacoastalnetwork.com/teams/dixon-maximilian/)
+<br>Consultant
+<br>Washington State Emergency Management Division
+<br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Linqiang.jpg?raw=true" alt="drawing" width="20%"/>
+<br>
