@@ -4,9 +4,6 @@
 <img src="https://github.com/cartograforce/LEAP-HI/blob/main/UHilo.png?raw=true" alt="drawing" width="20%"/>
 ![WW](https://github.com/cartograforce/LEAP-HI/blob/main/WWashington.png?raw=true)
 
-Doug Lambert
-<img src="https://github.com/cartograforce/LEAP-HI/blob/main/Doug.jpg?raw=true" alt="drawing" width="30%"/>
-
 <table border="0">
  <tr>
     <td><b style="font-size:30px">Title</b></td>
