@@ -1,8 +1,7 @@
 ## Interdisciplinary Research Team
 
 <h3>Pinar Okumus</h3>
-<div>Test Div</div>
-Associate Professor
+<div>Associate Professor</div>
 <br>University at Buffalo, SUNY
 <br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Pinar.jpg?raw=true" alt="drawing" width="20%"/>
 
