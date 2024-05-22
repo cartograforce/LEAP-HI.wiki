@@ -15,7 +15,7 @@ Doug Lambert
  <tr>
     <td><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Doug.jpg?raw=true" alt="drawing" width="30%"/>
 </td>
-    <td>Lorem ipsum ...</td>
+    <td>Douglas Lambert</td>
  </tr>
 </table>
 
