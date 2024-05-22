@@ -18,10 +18,18 @@
 <br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Negar.jpg?raw=true" alt="drawing" width="20%"/>
 <br>Dr. Elhami-Khorasani serves as a co-PI on the project. Her expertise includes resilience assessment of structures and communities under extreme events, including cascading and compunding multi-hazard events. She leads tasks focused on community-level risk assessment and the impact of mitigation actions on risk.
 
+[**Oceana Francis**](http://www.cee.hawaii.edu/faculty-staff-main-2/2-faculty/francis/)
+<br>Professor
+<br>University at Buffalo, SUNY
+<br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Oceana.jpg?raw=true" alt="drawing" width="20%"/>
+<br>Dr. Francis serves as a co-PI on the project. Her expertise includes coastal and riverine modeling, laboratory testing and instrumentation; assessing risk and vulnerability of infrastructure due to hydrodynamic hazards and climate change; and flood mitigation response. She leads tasks related to the simulation of coastal flooding on buildings and the implementation of inundation depths, using probability distribution functions, to create flood fragility functions.
 
+[**Rebekah Paci-Green**](https://cenv.wwu.edu/people/rebekah-paci-green)
+<br>Associate Professor
+<br>University at Buffalo, SUNY
+<br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Rebekah.jpg?raw=true" alt="drawing" width="20%"/>
+<br>Dr. Paci-Green serves as a co-PI on the project. She brings expertise in natural hazards planning and community-based approaches to disaster risk reduction. She leads tasks focused on understanding the socio-economic factors impacting individuals and on jurisdictions taking mitigation action under compounding hazards of salt-water deterioration and earthquakes. 
 
-Oceana ,Oceana Francis ,Professor,Univesity of Hawaii at Manoa,oceanaf@hawaii.edu,http://www.cee.hawaii.edu/faculty-staff-main-2/2-faculty/francis/
-Rebekah,Rebekah Paci-Green,Associate Professor,Western Washington University,greenr21@wwu.edu,https://cenv.wwu.edu/people/rebekah-paci-green
 Linqiang,Linqiang Yang ,Research Associate,Univesity of Hawaii at Manoa,linqiang@hawaii.edu,https://www.cherlab.org/our-team
 Erik,Erik Benson,Research Assistant,"University at Buffalo, SUNY",erikbens@buffalo.edu,https://www.linkedin.com/in/erik-benson-2421721a1/
 Max,Maximilian Dixon,Consultant,Washington State Emergency Management Division,maximilian.dixon@mil.wa.gov,https://wacoastalnetwork.com/teams/dixon-maximilian/
