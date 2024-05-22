@@ -13,3 +13,6 @@ Doug Lambert
     <td>Lorem ipsum ...</td>
  </tr>
 </table>
+
+<img src="https://github.com/cartograforce/LEAP-HI/blob/main/UHilo.png?raw=true" alt="drawing" width="20%"/>
+![WW](https://github.com/cartograforce/LEAP-HI/blob/main/WWashington.png?raw=true)
