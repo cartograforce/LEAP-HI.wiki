@@ -23,5 +23,4 @@
 <br>[pinaroku@buffalo.edu](mailto:pinaroku@buffalo.edu)
 <br>+1-716-645-4356
 
-![UB](https://github.com/cartograforce/LEAP-HI/blob/main/Pinar.jpg?raw=true)
 <img src="https://github.com/cartograforce/LEAP-HI/blob/main/Pinar.jpg?raw=true" alt="drawing" width="20%"/>
