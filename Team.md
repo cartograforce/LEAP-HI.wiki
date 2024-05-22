@@ -19,7 +19,6 @@
 **Pinar Okumus**
 <br>Associate Professor
 <br>University at Buffalo, SUNY
-<br>[pinaroku@buffalo.edu](mailto:pinaroku@buffalo.edu)
 <br>[(more)](https://engineering.buffalo.edu/civil-structural-environmental/people/faculty_directory/pinar-okumus.html)
 
 <img src="https://github.com/cartograforce/LEAP-HI/blob/main/Pinar.jpg?raw=true" alt="drawing" width="20%"/>
