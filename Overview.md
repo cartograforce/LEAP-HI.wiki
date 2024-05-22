@@ -7,6 +7,7 @@ Our research examines how the combined effects of flooding, saltwater deteriorat
 Communities living in these areas need support evaluating the compounding risk of saltwater deterioration and earthquakes, and identifying a range of effective mitigation options. Our findings will guide designers, building owners, insurers, city officials, and emergency responders in their hazard preparedness and response efforts. The findings will also inform building design, repair, retrofit, and maintenance policies and will raise public awareness of the long-term impacts of coastal flooding and mitigation options in earthquake prone areas.
 
 ![Project Org](https://github.com/cartograforce/LEAP-HI/blob/main/ProjectOrg.jpg?raw=true)
+<img src="https://github.com/cartograforce/LEAP-HI/blob/main/ProjectOrg.jpg?raw=true" alt="drawing" width="20%"/>
 _Research Tasks and Team Expertise_
 <br>
 <br>
