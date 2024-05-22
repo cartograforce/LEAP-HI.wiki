@@ -39,17 +39,17 @@
 [**Erik Benson**](https://www.linkedin.com/in/erik-benson-2421721a1/)
 <br>Research Assistant
 <br>University at Buffalo, SUNY
-<br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Linqiang.jpg?raw=true" alt="drawing" width="20%"/>
+<br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Erik.jpg?raw=true" alt="drawing" width="20%"/>
 <br>Erik Benson is a PhD student and research assistant. His focus is on modeling the corrosion of reinforced concrete due to coastal flooding, and the structural testing of corroded reinforced concrete.
 
 [**Doug Lambert**](https://engineering.buffalo.edu/civil-structural-environmental/people/post-docs.html)
 <br>Project Manager
 <br>University at Buffalo, SUNY
-<br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Linqiang.jpg?raw=true" alt="drawing" width="20%"/>
+<br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Doug.jpg?raw=true" alt="drawing" width="20%"/>
 <br>Dr. Lambert is co-manager of the project in collaboration with Dr. Okumus.  He brings extensive project management and multidisciplinary research experience from environmental engineering and oral history.
 
 [**Maximilian Dixon**](https://wacoastalnetwork.com/teams/dixon-maximilian/)
 <br>Consultant
 <br>Washington State Emergency Management Division
-<br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Linqiang.jpg?raw=true" alt="drawing" width="20%"/>
+<br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Max.jpg?raw=true" alt="drawing" width="20%"/>
 <br>
