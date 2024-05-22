@@ -8,3 +8,8 @@ Communities living in these areas need support evaluating the compounding risk o
 
 ![Project Org](https://github.com/cartograforce/LEAP-HI/blob/main/ProjectOrg.jpg?raw=true)
 _Research Tasks and Team Expertise_
+
+![UB](https://github.com/cartograforce/LEAP-HI/blob/main/UB.jpg?raw=true)
+<img src="https://github.com/cartograforce/LEAP-HI/blob/main/UHilo.png?raw=true" alt="drawing" width="20%"/>
+![WW](https://github.com/cartograforce/LEAP-HI/blob/main/WWashington.png?raw=true)
+_Research Collaboration by three Universities, SUNY Buffalo, University of Hawaii Manoa, Western Washington University._
