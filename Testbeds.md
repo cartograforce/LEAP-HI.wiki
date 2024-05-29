@@ -7,7 +7,7 @@ We will modify existing virtual communities, like the ones created by [NIST’s 
 We will first assess the objective risk from compounding coastal flooding-related saltwater deterioration and seismicity for the virtual testbed, then apply the refined proposed framework to a real testbed. Utilizing a virtual testbed will allow us to generalize the results and facilitate implementation at other sites.
 
 ![Virtual City](https://github.com/cartograforce/LEAP-HI/blob/main/VirtualModel1.png?raw=true)
-_Sample Virtual Testbed: 600 buildings representing an urban downtown area. A neighborhood within the testbed area including roadways and buildings._
+_Sample Virtual Testbed: 600 buildings representing an urban downtown area; to the bottom right, a neighborhood within the testbed area including roadways and buildings._
 
 ## Hilo, Hawaii
 
