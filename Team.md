@@ -43,10 +43,10 @@ Research Assistant
 <br>Erik Benson is a PhD student and research assistant. His focus is on modeling the corrosion of reinforced concrete due to coastal flooding, and the structural testing of corroded reinforced concrete.
 
 ### [**Maximilian Dixon**](https://wacoastalnetwork.com/teams/dixon-maximilian/)
-Consultant
+Hazards and Outreach Program Supervisor
 <br>Washington State Emergency Management Division
 <br><img src="https://github.com/cartograforce/LEAP-HI/blob/main/Max.jpg?raw=true" alt="drawing" width="20%"/>
-<br>
+<br>Maximilian Dixon is a consultant on the project. His expertise includes emergency management, geological hazards risk reduction, policy, preparedness, and outreach. His tasks primarily involve assisting with dissemination of research results to end users, the public, and the engineering community.
 
 ### [**Douglas Lambert**](https://engineering.buffalo.edu/civil-structural-environmental/people/post-docs.html)
 Project Manager
